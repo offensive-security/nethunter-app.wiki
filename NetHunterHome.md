@@ -1,0 +1,1 @@
+NetHunter Home contains information about your internal IP adress and utilizes a script to fetch your external IP address.
