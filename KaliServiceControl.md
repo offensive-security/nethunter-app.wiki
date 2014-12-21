@@ -1,4 +1,4 @@
-Kali Service Control lets you control various services in NetHunter such as;
+Kali Service Control lets you enable or disable the following services:
 
 * SSH
 * Dnsmasq
