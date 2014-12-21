@@ -7,7 +7,7 @@ The app consists of 9 tabs;
 * [NetHunter Home](https://github.com/offensive-security/nethunter-app/wiki/NetHunterHome)
 * [Kali Launcher](https://github.com/offensive-security/nethunter-app/wiki/KaliLauncher)
 * [Kali Service Control](https://github.com/offensive-security/nethunter-app/wiki/KaliServiceControl)
-* [HID Keyboard Attack](https://github.com/offensive-security/nethunter-app/wiki/wiki/HIDKeyboardAttack)
+* [HID Keyboard Attack](https://github.com/offensive-security/nethunter-app/wiki/HIDKeyboardAttack)
 * [BadUSB MITM Attack](https://github.com/offensive-security/nethunter-app/wiki/BadUSBMITMAttack)
 * [MANA Evil Access Point](https://github.com/offensive-security/nethunter-app/wiki/wiki/MANAEvilAccessPoint)
 * [Dnsmasq Service](https://github.com/offensive-security/nethunter-app/wiki/DnsmasqService)
