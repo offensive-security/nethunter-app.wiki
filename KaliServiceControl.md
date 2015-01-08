@@ -6,5 +6,4 @@ Kali Service Control lets you enable or disable the following services:
 * OpenVPN
 * Apache
 * Metasploit
-* DHCP
-* BeefXSS
+* BeEF Framework
