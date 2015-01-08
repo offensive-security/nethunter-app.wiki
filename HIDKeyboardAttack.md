@@ -14,6 +14,18 @@ Verify your settings and tap the Update button. You will receive a confirmation 
 
 The Windows CMD tab executes the commands given in the box below. Update the commands to your liking and click the Update button to update the settings.
 
-**Execute the attack**
+**Menu Options**
 
-Press the menu button and choose Admin if you wish to choose operating system such as Windows 7 or Windows 8 to execute the commands on. Then press the execute button to start the attack.
+If you press the menu button you get access to several commands:
+* UAC Bypass
+
+From the UAC Bypass option you can choose to bypass UAC on Windows 7, Windows 8 or not at all.
+* Keyboard Layout
+
+If the computer you are exploiting are running an operative system other than English, you can set the keyboard layout here. Currently, the layouts available are English, French, Spanish, German and Swedish.
+* Execute Attack
+
+Executes the attack.
+* Reset USB
+
+If the attack becomes non-responsive, use this option to freshen up the USB stack.
