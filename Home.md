@@ -11,7 +11,6 @@ The app consists of 9 tabs;
 * [BadUSB MITM Attack](https://github.com/offensive-security/nethunter-app/wiki/BadUSBMITMAttack)
 * [MANA Evil Access Point](https://github.com/offensive-security/nethunter-app/wiki/wiki/MANAEvilAccessPoint)
 * [Dnsmasq Service](https://github.com/offensive-security/nethunter-app/wiki/DnsmasqService)
-* [Hostapd Service](https://github.com/offensive-security/nethunter-app/wiki/HostapdService)
 * [Iptables Configuration](https://github.com/offensive-security/nethunter-app/wiki/IptablesConfiguration)
 
 
